@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Drishti-2W AI is an AI-powered road safety prototype for detecting road objects and analyzing visual hazards.">
+
+    <title>Drishti-2W AI | Smart Road Safety</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+
+        <div class="logo">
+            Drishti-2W <span>AI</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#analyzer">Analyzer</a>
+            <a href="#about">About</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-layout">
+
+                <div class="hero-content">
+
+                    <p class="tagline">
+                        AI-POWERED ROAD SAFETY MONITOR
+                    </p>
+
+                    <h1>
+                        Drishti-2W <span>AI</span>
+                    </h1>
+
+                    <h2>
+                        Smart Vision for Safer Roads
+                    </h2>
+
+                    <p class="description">
+                        Detect road objects, analyze visual hazards
+                        and improve road safety awareness using
+                        Artificial Intelligence.
+                    </p>
+
+                    <div class="hero-highlights">
+
+                        <div>
+                            <span>01</span>
+                            <p>AI Detection</p>
+                        </div>
+
+                        <div>
+                            <span>02</span>
+                            <p>Risk Analysis</p>
+                        </div>
+
+                        <div>
+                            <span>03</span>
+                            <p>Smart Insights</p>
+                        </div>
+
+                    </div>
+
+                    <a href="#analyzer" class="primary-btn">
+                        Analyze Video →
+                    </a>
+
+                </div>
+
+                <!-- AI Visual Panel -->
+                <div class="hero-visual">
+
+                    <div class="visual-glow"></div>
+
+                    <div class="visual-label label-car">
+                        CAR DETECTED
+                    </div>
+
+                    <div class="visual-label label-bike">
+                        TWO-WHEELER
+                    </div>
+
+                    <div class="visual-label label-person">
+                        PERSON DETECTED
+                    </div>
+
+                    <div class="visual-center">
+
+                        <span>AI</span>
+
+                        <h3>ROAD VISION</h3>
+
+                        <p>
+                            Intelligent Safety Monitoring
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Video Analyzer -->
+        <section class="analyzer" id="analyzer">
+
+            <h2>AI Road Video Analyzer</h2>
+
+            <p>
+                Upload a recorded road video to begin AI detection
+                and experimental visual risk analysis.
+            </p>
+
+            <div class="upload-box">
+
+                <input
+                    type="file"
+                    id="videoInput"
+                    accept=".mp4,.avi,.mov,.mkv"
+                >
+
+                <button id="analyzeBtn">
+                    Analyze Video
+                </button>
+
+                <p id="fileName">
+                    No video selected
+                </p>
+
+                <!-- Video Preview -->
+                <div
+                    id="videoPreviewContainer"
+                    class="video-preview-container"
+                    hidden
+                >
+
+                    <h3>Video Preview</h3>
+
+                    <video
+                        id="videoPreview"
+                        controls
+                    ></video>
+
+                </div>
+
+            </div>
+
+            <!-- Status -->
+            <div
+                id="status"
+                class="status"
+                aria-live="polite"
+            ></div>
+
+            <!-- Analysis Results -->
+            <div
+                id="results"
+                class="results"
+            ></div>
+
+            <!-- CSV Download -->
+            <button
+                id="downloadReportBtn"
+                hidden
+            >
+                Download Analysis Report
+            </button>
+
+            <!-- Risk Distribution -->
+            <div class="result-card chart-card">
+
+                <h3>Risk Distribution Chart</h3>
+
+                <canvas id="riskChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+
+            <h2>About Drishti-2W AI</h2>
+
+            <p class="about-description">
+                An intelligent road safety prototype designed to
+                identify road users and provide experimental
+                visual hazard indicators from recorded videos.
+            </p>
+
+            <div class="features">
+
+                <div class="feature-card">
+
+                    <h3>01. AI Object Detection</h3>
+
+                    <p>
+                        YOLO identifies people, bicycles,
+                        cars, motorcycles, buses and trucks.
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <h3>02. Risk Analysis</h3>
+
+                    <p>
+                        A basic visual heuristic assigns
+                        LOW, MEDIUM or HIGH alert levels.
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <h3>03. Smart Insights</h3>
+
+                    <p>
+                        View detection counts, average AI
+                        confidence and analysis statistics.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            Drishti-2W AI | Student Road Safety Prototype
+        </p>
+
+        <p>
+            Vision Today. Safety Tomorrow.
+        </p>
+
+        <p class="footer-note">
+            For research and controlled demonstrations only.
+            Not a replacement for rider attention.
+        </p>
+
+    </footer>
+
+    <!-- Chart.js must load before script.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
+
