@@ -1,11 +1,20 @@
-
 # Drishti-2W AI
 
-### AI-Powered Real-Time Road Hazard Detection and Intelligent Safety Alert System for Two-Wheeler Riders
+### AI-Powered Road Object Detection and Basic Hazard Assessment
 
-**Hackathon Theme:** Protecting Two-Wheeler Riders and Pedestrians
+**Hackathon Theme:** Theme 2 – Protecting Two-Wheeler Riders and Pedestrians
 
 **Project Type:** Artificial Intelligence / Software Prototype
+
+**Project Stage:** Working Proof of Concept (PoC)
+
+---
+
+## 🌐 Live Demo
+
+**Deployed Website:** [https://drishti-2w-ai.onrender.com](https://drishti-2w-ai.onrender.com)
+
+The application allows users to upload recorded road videos and view AI-based object detection results through a web dashboard.
 
 ---
 
@@ -13,7 +22,7 @@
 
 Two-wheeler riders and pedestrians are vulnerable road users. Identifying surrounding road users and possible hazards is important for improving road safety awareness.
 
-Drishti-2W AI explores how computer vision can help identify road objects and highlight potential visual hazards in recorded road videos.
+Drishti-2W AI explores how computer vision can help identify road objects and highlight potential visual concerns in recorded road videos.
 
 ## 2. Proposed Solution
 
@@ -28,7 +37,7 @@ It uses the YOLO object detection model and OpenCV to identify road users such a
 - Buses
 - Trucks
 
-The system also applies a basic visual risk analysis method and presents the results through a web dashboard.
+The system also applies a basic experimental visual risk analysis method and presents the results through a web dashboard.
 
 ## 3. Key Features
 
@@ -45,7 +54,7 @@ The system also applies a basic visual risk analysis method and presents the res
 ## 4. Technologies Used
 
 | Technology | Purpose |
-|---|---|
+| ---------- | ------- |
 | Python | Backend development |
 | Flask | Web application |
 | YOLO | Object detection |
@@ -71,29 +80,22 @@ The system also applies a basic visual risk analysis method and presents the res
 
 ```text
 Drishti-2W-AI/
-│
 ├── app.py
 ├── config.py
 ├── requirements.txt
 ├── README.md
-│
 ├── detection/
 │   ├── detector.py
 │   ├── risk_analyzer.py
 │   ├── tracking.py
 │   ├── audio_alert.py
 │   └── video_processor.py
-│
 ├── templates/
 │   └── index.html
-│
 ├── static/
 │   ├── css/
-│   │   └── style.css
 │   ├── js/
-│   │   └── script.js
 │   └── uploads/
-│
 ├── sample_videos/
 └── results/
 ```
@@ -109,7 +111,7 @@ Drishti-2W-AI/
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/chinmaya-sri/Drishti-2W-AI.git
 cd Drishti-2W-AI
 ```
 
@@ -187,6 +189,8 @@ Drishti-2W AI explores the use of artificial intelligence and computer vision to
 
 It aims to support research into technology-assisted road safety for two-wheeler riders and pedestrians.
 
+Future evaluation will compare detection results with manually labelled video frames and assess detection performance and processing time.
+
 ## 12. Safety Disclaimer
 
 This is an experimental student prototype for research and controlled demonstrations.
@@ -195,8 +199,21 @@ It is not a certified road safety device, does not provide validated collision w
 
 ## 13. Project Status
 
-**Stage:** Proof of Concept (PoC)
+**Stage:** Working Proof of Concept (PoC)
 
 **Development:** Core video processing, object detection and web dashboard implemented.
 
+**Deployment:** Public website deployed on Render.
+
 Further testing and improvements are planned.
+
+## 14. Project Links
+
+- **GitHub Repository:** [Drishti-2W AI – GitHub](https://github.com/chinmaya-sri/Drishti-2W-AI)
+- **Live Website:** [Drishti-2W AI – Live Demo](https://drishti-2w-ai.onrender.com)
+- **Demo Video:** [Watch Demo Video](https://drive.google.com/file/d/1YVppJtsaQx4Q2RgrzyyD5ySCRIxmbM0T/view?usp=sharing)
+- **Pitch Deck:** [View Card 04 Pitch Deck](https://docs.google.com/presentation/d/1Zt6wcreYtWG7WSFRSl69bSeDQwKkNHfX/edit?usp=sharing&ouid=105782720609549142953&rtpof=true&sd=true)
+
+---
+
+**Developed as a student road-safety prototype for the Hackathon.**
